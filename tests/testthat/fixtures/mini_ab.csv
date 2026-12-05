@@ -1,0 +1,6 @@
+,user id,test group,converted,total ads,most ads day,most ads hour
+0,1001,ad,True,130,Monday,20
+1,1002,ad,False,93,Tuesday,22
+2,1003,psa,False,12,Friday,9
+3,1004,psa,True,8,Monday,0
+4,1005,ad,False,40,Sunday,23
