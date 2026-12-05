@@ -1,0 +1,17 @@
+# Raw data is downloaded, never committed
+data/raw/
+*.zip
+# renv: lockfile and activate script are committed, the local library is not
+renv/library/
+renv/staging/
+renv/sandbox/
+renv/python/
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+# Local-only notes
+HANDOFF.md
+# OS files
+Thumbs.db
+.DS_Store

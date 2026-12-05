@@ -1,0 +1,19 @@
+Package: abtestanalysis
+Title: A/B Test Analysis: SRM, Two-Proportion Test, Power and Decision Memo
+Version: 0.1.0
+Description: Functions and scripts for analysing a two-arm A/B test on a binary
+    outcome: sample ratio mismatch check, two-proportion test, Wald and bootstrap
+    confidence intervals, power and minimum detectable effect, Holm adjustment.
+    Personal portfolio project on a public dataset.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    dplyr,
+    tibble,
+    ggplot2,
+    pwr,
+    readr
+Suggests:
+    lintr,
+    testthat
+Config/testthat/edition: 3
