@@ -4,7 +4,7 @@
 
 A/B test analysed in R: sample ratio mismatch check, two-proportion test, Wald and bootstrap confidence intervals, power and minimum detectable effect, Holm adjustment, and a one-page decision memo. Personal project on public data.
 
-Your p-value is 0.04. Ship it? This repo is about the questions that come before that.
+The questions this analysis answers before reading the p-value: did randomisation work, is the effect large enough to matter, and was the test powered to detect it.
 
 ## Problem
 A test can show a clear p-value and still be the wrong basis for a decision. Three things come first: did the randomisation work (SRM), is the effect big enough to matter (CI against a practical threshold), and could the test detect the effect you care about (power)?
@@ -47,12 +47,12 @@ From the run of `scripts/run_analysis.R` (see `results/summary.csv`):
 Decision and reasoning: `memo.md`. Figures: `figures/conversion_by_group.png`, `figures/lift_by_day.png`.
 
 ## How to run (Windows, clean clone)
-R 4.6.2 is installed at `C:\Program Files\R\R-4.6.2\bin\Rscript.exe` and is not on PATH, so the full path is used.
+Developed with R 4.6.2. If `Rscript` is not on your PATH, set `$Rscript` below to its full path.
 
 ```powershell
 git clone https://github.com/Brahimi-Hachem/ab-test-analysis-r.git
 cd ab-test-analysis-r
-$Rscript = "C:\Program Files\R\R-4.6.2\bin\Rscript.exe"
+$Rscript = "Rscript"   # or the full path to Rscript.exe
 & $Rscript -e "renv::restore(prompt = FALSE)"   # project-local library from renv.lock
 & $Rscript scripts/download_data.R              # fetches and checksums the CSV into data/raw/
 & $Rscript tests/testthat.R                     # tests
