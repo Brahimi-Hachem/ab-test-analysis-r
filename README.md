@@ -103,4 +103,4 @@ renv.lock          locked package versions; renv/ holds the activation script
 ## Licence
 Code: MIT (see `LICENSE`). Data: CC0 as stated on the Kaggle source page; the data is not redistributed in this repo.
 
-Built with AI assistance for scaffolding and review; data choices, analysis and write-up are mine.
+
